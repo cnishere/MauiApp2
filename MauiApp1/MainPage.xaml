@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.MainPage"
+             BackgroundColor="White">
+
+    <VerticalStackLayout Spacing="0" Padding="0">
+
+        <Grid BackgroundColor="#4B0082" HeightRequest="40" Padding="10,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <Label Grid.Column="0" Text="8:12" TextColor="White" VerticalOptions="Center" FontSize="14"/>
+
+            <HorizontalStackLayout Grid.Column="1" Spacing="5" VerticalOptions="Center">
+                <Label Text="📶" TextColor="White" FontSize="14"/>
+                <Label Text="🔋" TextColor="White" FontSize="14"/>
+            </HorizontalStackLayout>
+        </Grid>
+
+        <Border Background="White" StrokeThickness="0" Padding="20,15">
+            <Label Text="Charis Ngu BCS23090007" HorizontalOptions="Center" VerticalOptions="Center" FontSize="16" TextColor="#333333"/>
+        </Border>
+
+        <Image Source="C:\Users\User\Desktop\School\CS YEAR 3 SEMESTER 1\MOBILE APP DEV\Images Group 2\image7.jpeg"
+               Aspect="AspectFill"
+               HeightRequest="200"/>
+
+        <Grid BackgroundColor="#FFF8DC" Padding="20,15">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <Label Grid.Row="0" Grid.Column="0" Text="Silly Dog" FontSize="20" FontAttributes="Bold" TextColor="#333333"/>
+            <Image Grid.Row="0" Grid.Column="1" Source="symbolmale.png" HeightRequest="20" WidthRequest="20"/>
+
+            <Label Grid.Row="1" Grid.Column="0" Text="Pug" FontSize="16" TextColor="#666666" Margin="0,5,0,0"/>
+            <HorizontalStackLayout Grid.Row="1" Grid.Column="1" Spacing="5" VerticalOptions="Center">
+                <Image Source="clock.png" HeightRequest="20" WidthRequest="20"/>
+                <Label Text="1 year old" FontSize="14" TextColor="#666666"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Grid.Row="2" Grid.ColumnSpan="2" Spacing="5" Margin="0,10,0,0">
+                <Image Source="location.png" HeightRequest="14" WidthRequest="14" VerticalOptions="Start"/>
+                <Label Text="15 Lorong 8A, Taman Indah, 94300 Sibu, Sarawak" FontSize="14" TextColor="#666666" LineBreakMode="WordWrap" VerticalOptions="Start"/>
+            </HorizontalStackLayout>
+        </Grid>
+
+        <Grid Padding="20,15">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Column="0" HeightRequest="40" WidthRequest="40" StrokeThickness="0" Padding="0">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="20"/>
+                </Border.StrokeShape>
+                <Image Source="owner1.jpeg" Aspect="AspectFill"/>
+            </Border>
+
+            <Label Grid.Column="1" Text="Handsome Boy" VerticalOptions="Center" Margin="10,0,0,0" FontSize="16" TextColor="Black"/>
+
+            <Label Grid.Column="2" Text="21.10.2025" VerticalOptions="Center" HorizontalOptions="End" FontSize="14" TextColor="#666666"/>
+        </Grid>
+
+        <Label Text="Hi! Silly Dog is a long-haired Chihuahua."
+               Padding="20,10"
+               FontSize="16"
+               TextColor="#333333"
+               LineBreakMode="WordWrap"/>
+
+        <FlexLayout Direction="Row"
+                    AlignItems="Center"
+                    JustifyContent="SpaceBetween"
+                    Padding="20,10,20,20">
+
+            <Button Text="♡"
+                    FontSize="15"
+                    WidthRequest="50"
+                    HeightRequest="50"
+                    CornerRadius="25"
+                    BackgroundColor="White"
+                    BorderColor="#DDDDDD"
+                    BorderWidth="1"
+                    TextColor="#333333"/>
+
+            <Button Text="Adoption"
+                    FontSize="16"
+                    BackgroundColor="#FFC107"
+                    TextColor="#333333"
+                    CornerRadius="25"
+                    FlexLayout.Grow="1"
+                    Margin="10,0,0,0"/>
+        </FlexLayout>
+
+        <BoxView HeightRequest="30" BackgroundColor="Black" VerticalOptions="End"/>
+
+    </VerticalStackLayout>
+</ContentPage>
